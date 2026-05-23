@@ -1,0 +1,3 @@
+scan:
+  yara: true
+  heuristics: true

@@ -1,0 +1,17 @@
+requests
+python-magic-bin
+pillow
+beautifulsoup4
+openpyxl
+pdfplumber
+python-docx
+python-whois
+dnspython
+py7zr
+rarfile
+pyelftools
+olefile
+pefile
+ppdeep
+yara-python
+lief

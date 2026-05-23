@@ -1,0 +1,96 @@
+{
+  "obfuscation_patterns": [
+    [
+      "eval\\s*\\(",
+      "eval() вызов"
+    ],
+    [
+      "exec\\s*\\(",
+      "exec() вызов"
+    ],
+    [
+      "base64_decode",
+      "Base64 декодирование"
+    ],
+    [
+      "\\\\x[0-9a-fA-F]{2}",
+      "Hex escape последовательности"
+    ],
+    [
+      "chr\\s*\\(",
+      "chr() функция"
+    ],
+    [
+      "fromCharCode",
+      "fromCharCode метод"
+    ],
+    [
+      "powershell\\.exe",
+      "PowerShell вызов"
+    ],
+    [
+      "-EncodedCommand",
+      "Encoded команда"
+    ],
+    [
+      "-e\\s+[A-Za-z0-9+/=]+",
+      "Base64 encoded команда"
+    ],
+    [
+      "Invoke-",
+      "PowerShell Invoke команды"
+    ],
+    [
+      "IEX\\s*\\(",
+      "Invoke Expression"
+    ],
+    [
+      "Write-Host",
+      "PowerShell вывод"
+    ],
+    [
+      "wscript\\.shell",
+      "WScript объект"
+    ],
+    [
+      "Shell\\.Application",
+      "Shell Application"
+    ],
+    [
+      "ActiveXObject",
+      "ActiveX Object"
+    ],
+    [
+      "regsvr32",
+      "RegSvr32 вызов"
+    ],
+    [
+      "certutil\\s+-decode",
+      "CertUtil декодирование"
+    ],
+    [
+      "rundll32",
+      "RunDLL32 вызов"
+    ],
+    [
+      "mshta",
+      "MSHTA вызов"
+    ],
+    [
+      "window\\.location\\.href\\s*=",
+      "Перенаправление"
+    ],
+    [
+      "document\\.write\\s*\\(",
+      "Динамическая запись"
+    ],
+    [
+      "/\\*.*?\\*/",
+      "Многострочные комментарии"
+    ],
+    [
+      "//.*$",
+      "Однострочные комментарии"
+    ]
+  ]
+}

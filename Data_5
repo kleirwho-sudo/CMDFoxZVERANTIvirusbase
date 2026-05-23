@@ -1,0 +1,6 @@
+{
+  "limits": {
+    "max_file_size_mb": 25,
+    "scan_timeout": 45
+  }
+}
